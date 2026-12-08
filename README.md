@@ -1,6 +1,6 @@
 # pyffdb
 
-Official Python client for the **Flora and Fauna Database of Bangladesh (FFDB)** public API (`https://ffdb.bd/api`).
+Official Python client for the **Flora and Fauna Database of Bangladesh (FFDB)** public API (`https://ffdb.bd/api/health`).
 
 Designed for biodiversity researchers, students, and data scientists with **zero-waste server behavior**:
 - **Local disk caching** (`~/.cache/pyffdb` or `FFDB_CACHE_DIR`) so re-running notebook cells hits your local disk instead of the server.
