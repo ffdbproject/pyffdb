@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pyffdb"
+version = "0.1.0"
+description = "Official Python client for the Flora and Fauna Database of Bangladesh (FFDB) API"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+  { name = "FFDB Project", email = "contact@ffdb.bd" }
+]
+keywords = ["biodiversity", "bangladesh", "flora", "fauna", "ecology", "taxonomy", "ffdb"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering :: Bio-Informatics"
+]
+dependencies = []
+
+[project.optional-dependencies]
+pandas = ["pandas>=1.5"]
+notebooks = ["pandas>=1.5", "matplotlib>=3.7", "folium>=0.14", "jupyter"]
+dev = ["pytest>=7.0", "pandas>=1.5"]
+
+[project.urls]
+Homepage = "https://ffdb.bd"
+Documentation = "https://ffdb.bd/api-docs"
+Repository = "https://github.com/ffdbproject/pyffdb"
+Issues = "https://github.com/ffdbproject/pyffdb/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
